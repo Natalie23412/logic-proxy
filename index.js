@@ -52,10 +52,6 @@ app.post('/generate', async (req, res) => {
   }
 });
 
-const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => console.log('Proxy running on port', PORT));
-```
-
-**`.gitignore`**
-```
-node_modules
+app.listen(3000, () => {
+  console.log("Proxy running on port 3000");
+});
